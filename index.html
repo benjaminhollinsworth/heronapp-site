@@ -3,15 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Heron</title>
-<link rel="stylesheet" href="style.css">
+<title>Heron: school emails into tasks</title>
+<meta name="description" content="Made by parents, for parents. Heron reads everything your children’s schools send, and tells you what to do and when. For iPhone and Android.">
+<meta name="theme-color" content="#254E83">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
+<header class="hero">
+  <div class="hero-scene">
+    <svg class="scene" viewBox="0 0 360 240" role="img" aria-label="A heron reaching into the water at dawn"><defs><linearGradient x1="0" y1="0" x2="0" y2="1" id="sky"><stop offset="0" stop-color="#6298CB"/><stop offset="1" stop-color="#FBC7AD"/></linearGradient><linearGradient x1="0" y1="0" x2="0" y2="1" id="water"><stop offset="0" stop-color="#417DB9"/><stop offset="1" stop-color="#254E83"/></linearGradient><clipPath id="below"><rect x="0" y="200" width="360" height="40"/></clipPath><g id="heron"><line x1="141" y1="149" x2="136" y2="200" stroke="#1A2128" stroke-width="2.5" stroke-linecap="round"/><line x1="151" y1="149" x2="153" y2="200" stroke="#1A2128" stroke-width="2.5" stroke-linecap="round"/><path d="M98 146 C112 134 138 120 162 118 C172 117 178 112 184 106 C196 96 212 102 216 124 C219 144 225 158 233 164 C238 166 241 171 237 176 C229 176 220 168 213 150 C209 134 207 112 198 108 C191 106 188 116 186 126 C182 144 166 150 148 150 C130 150 112 149 98 146 Z" fill="#1A2128"/><line x1="231" y1="164" x2="218" y2="159" stroke="#1A2128" stroke-width="1.5" stroke-linecap="round"/><path d="M236 169 L263 199 L233 175 Z" fill="#E35E35"/></g></defs><rect x="0" y="0" width="360" height="188" fill="url(#sky)"/><circle cx="300" cy="54" r="26" fill="#F2C363"/><rect x="0" y="188" width="360" height="52" fill="url(#water)"/><g clip-path="url(#below)" opacity="0.18"><use href="#heron" transform="translate(0 400) scale(1 -1)"/></g><use href="#heron"/><line x1="280" y1="198" x2="320" y2="198" stroke="#88B5DD" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/><line x1="292" y1="208" x2="312" y2="208" stroke="#88B5DD" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/><ellipse cx="263" cy="200" rx="8" ry="2.24" fill="none" stroke="#D3E8F8" stroke-width="1.25" opacity="0.85"/><ellipse cx="263" cy="200" rx="16" ry="4.48" fill="none" stroke="#D3E8F8" stroke-width="1.25" opacity="0.6"/><ellipse cx="263" cy="200" rx="26" ry="7.28" fill="none" stroke="#D3E8F8" stroke-width="1.25" opacity="0.35"/></svg>
+    <a class="brand" href="./"><svg class="wordmark" viewBox="38 50 2535 722" role="img" aria-label="Heron"><path fill="currentColor" d="M63 760V60H175V328Q200 289 238 268.5Q276 248 324 248Q383 248 426 272Q469 296 491.5 346.5Q514 397 514 478V760H402V504Q402 444 388 411.5Q374 379 349.5 366Q325 353 293 353Q236 352 205.5 390Q175 428 175 499V760ZM850 772Q777 772 720.5 738.5Q664 705 631.5 646Q599 587 599 510Q599 433 632 374Q665 315 722.5 281.5Q780 248 854 248Q921 248 975 282.5Q1029 317 1060.5 382Q1092 447 1092 537H715Q720 600 761.5 636Q803 672 860 672Q906 672 936 651.5Q966 631 983 598L1082 640Q1061 680 1028.5 710Q996 740 951.5 756Q907 772 850 772ZM722 451H971Q968 415 950 391.5Q932 368 906 356Q880 344 851 344Q823 344 794.5 355.5Q766 367 746 391Q726 415 722 451ZM1178 760V260H1290V351Q1320 304 1368 281Q1416 258 1467 258V365Q1421 365 1380.5 377.5Q1340 390 1315 418Q1290 446 1290 492V760ZM1771 772Q1696 772 1637.5 738.5Q1579 705 1546 646Q1513 587 1513 510Q1513 433 1545.5 374Q1578 315 1636 281.5Q1694 248 1769 248Q1844 248 1902 281.5Q1960 315 1992.5 374Q2025 433 2025 510Q2025 587 1993 646Q1961 705 1903 738.5Q1845 772 1771 772ZM1771 669Q1812 669 1844 648.5Q1876 628 1894 592.5Q1912 557 1912 510Q1912 463 1893.5 427.5Q1875 392 1843 371.5Q1811 351 1769 351Q1727 351 1695 371Q1663 391 1645 427Q1627 463 1627 510Q1627 557 1645.5 592.5Q1664 628 1696.5 648.5Q1729 669 1771 669ZM2122 760V260H2227L2232 331Q2256 291 2294.5 269.5Q2333 248 2383 248Q2443 248 2485.5 272Q2528 296 2550.5 346.5Q2573 397 2573 478V760H2461V504Q2461 444 2447.5 411.5Q2434 379 2409.5 366Q2385 353 2352 353Q2296 352 2265 390Q2234 428 2234 499V760Z"/><path d="M175 60 L660 128 L175 190 Z" fill="#E35E35"/><circle class="eye" cx="119" cy="118" r="28"/></svg></a>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="overline">Made by parents, for parents</p>
+      <h1>Never miss a thing from school</h1>
+      <p class="lead">Heron reads everything your children’s schools send, and tells you what to do and when.</p>
+      <div class="ctas"><a class="cta cta-primary" href="https://apps.apple.com/gb/app/id6834426433">Get it on iPhone</a><a class="cta cta-primary" href="android/">Get it on Android</a></div>
+      <p class="stage">Heron is new, and opening school by school. Install it, then ask to try it.</p>
+    </div>
+    <div class="hero-phone"><img src="assets/tasks.jpg" width="550" height="1127" alt="Heron’s Tasks screen: each task with when it’s due, what you’ll need, and who’s doing it."></div>
+  </div>
+</header>
+
 <main>
-<h1>Heron</h1>
-<p class="lead">Heron is an app for iPhone and Android. Forward it your children’s school emails, and it turns them into a list of what needs doing.</p>
-<p>Heron is opening school by school, by invitation.</p>
-<p><a href="terms/">Terms of use</a> · <a href="privacy/">Privacy notice</a> · <a href="delete-account/">Delete your account</a> · <a href="mailto:support@heronapp.co.uk">support@heronapp.co.uk</a></p>
+  <section class="section">
+    <h2>How it works</h2>
+    <ol class="how">
+      <li><h3>Add your children</h3><p>Their school, year and class, so you only see what’s for them.</p></li>
+      <li><h3>See what’s coming, straight away</h3><p>Heron reads your school’s website for dates, events and their usual week.</p></li>
+      <li><h3>Send Heron your school emails</h3><p>Set your email up once, and it forwards them to Heron from then on. It takes about 10 minutes, and Heron guides you through it.</p></li>
+    </ol>
+  </section>
+
+  <section class="section">
+    <h2>What you get</h2>
+    <div class="cards">
+      <div class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path class="primary" d="M5 5h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7c0-1.1.9-2 2-2zm3 7a1 1 0 0 0 0 2h8a1 1 0 0 0 0-2H8zm0 4a1 1 0 0 0 0 2h4a1 1 0 0 0 0-2H8z"/><path class="secondary" d="M15 4a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V6c0-1.1.9-2 2-2 0-1.1.9-2 2-2h2a2 2 0 0 1 2 2z"/></svg><h3>Tasks for each child</h3><p>What needs doing, when it’s due, and what they’ll need.</p></div>
+      <div class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path class="primary" d="M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6c0-1.1.9-2 2-2zm0 5v10h14V9H5z"/><path class="secondary" d="M7 2a1 1 0 0 1 1 1v3a1 1 0 1 1-2 0V3a1 1 0 0 1 1-1zm10 0a1 1 0 0 1 1 1v3a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1z"/></svg><h3>Ready for tomorrow</h3><p>What to pack, the evening before: uniform, kit and anything special.</p></div>
+      <div class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle class="secondary" cx="12" cy="19" r="3"/><path class="primary" d="M10.02 4.28L10 4a2 2 0 1 1 3.98.28A7 7 0 0 1 19 11v5a1 1 0 0 0 1 1 1 1 0 0 1 0 2H4a1 1 0 0 1 0-2 1 1 0 0 0 1-1v-5a7 7 0 0 1 5.02-6.72z"/></svg><h3>Reminders at the right time</h3><p>Heron reminds you before things are due, or when you choose.</p></div>
+      <div class="card"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path class="primary" d="M15 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7 8a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1z"/><path class="secondary" d="M9 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7 8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1z"/></svg><h3>Shared with the other parent</h3><p>See who’s doing what, and ask them to take something on.</p></div>
+    </div>
+  </section>
+
+  <section class="section trust">
+    <h2>Heron only sees your school emails</h2>
+    <p class="trust-lead">It never connects to your inbox. You set your email to forward your school emails to Heron, and only those. Heron is about your children, so it’s built to keep their information safe.</p>
+    <ul class="promises">
+      <li><svg class="icon icon-night" viewBox="0 0 24 24" aria-hidden="true"><path class="primary" d="M22 8.62V18a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8.62l9.55 4.77a1 1 0 0 0 .9 0L22 8.62z"/><path class="secondary" d="M12 11.38l-10-5V6c0-1.1.9-2 2-2h16a2 2 0 0 1 2 2v.38l-10 5z"/></svg><span>You choose what’s forwarded, and can stop at any time.</span></li>
+      <li><svg class="icon icon-night" viewBox="0 0 24 24" aria-hidden="true"><path class="secondary" d="M12 10v3a2 2 0 0 0-1 3.73V18a1 1 0 0 0 1 1v3H5a2 2 0 0 1-2-2v-8c0-1.1.9-2 2-2h7z"/><path class="primary" d="M12 19a1 1 0 0 0 1-1v-1.27A2 2 0 0 0 12 13v-3h3V7a3 3 0 0 0-6 0v3H7V7a5 5 0 1 1 10 0v3h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7v-3z"/></svg><span>Only your family sees your family’s information.</span></li>
+      <li><svg class="icon icon-night" viewBox="0 0 24 24" aria-hidden="true"><path class="primary" d="M5 5h14l-.89 15.12a2 2 0 0 1-2 1.88H7.9a2 2 0 0 1-2-1.88L5 5zm5 5a1 1 0 0 0-1 1v6a1 1 0 0 0 2 0v-6a1 1 0 0 0-1-1zm4 0a1 1 0 0 0-1 1v6a1 1 0 0 0 2 0v-6a1 1 0 0 0-1-1z"/><path class="secondary" d="M8.59 4l1.7-1.7A1 1 0 0 1 11 2h2a1 1 0 0 1 .7.3L15.42 4H19a1 1 0 0 1 0 2H5a1 1 0 1 1 0-2h3.59z"/></svg><span>Delete everything, whenever you like.</span></li>
+    </ul>
+    <details class="detail">
+      <summary>More detail</summary>
+      <ul>
+        <li>Heron is registered with the Information Commissioner’s Office, the UK’s data protection regulator.</li>
+        <li>Your information is stored in the UK.</li>
+        <li>The AI that reads your school emails doesn’t learn from them, and deletes them within 30 days.</li>
+        <li>Heron keeps your school emails, and what it found in them, until you delete them or your account.</li>
+        <li>We never sell your information, or use it for anything but Heron.</li>
+      </ul>
+      <p><a href="privacy/">Read the privacy notice</a></p>
+    </details>
+  </section>
+
+  <section class="section closing">
+    <h2>Where Heron is at</h2>
+    <p>Heron is new, and growing school by school. Install it, and ask to try it from the app.</p>
+    <p>We’re improving it all the time, so if something isn’t right, we’d really like to hear: <a href="mailto:support@heronapp.co.uk">support@heronapp.co.uk</a>.</p>
+    <div class="ctas ctas-light"><a class="cta cta-primary" href="https://apps.apple.com/gb/app/id6834426433">Get it on iPhone</a><a class="cta cta-primary" href="android/">Get it on Android</a></div>
+  </section>
 </main>
+
+<footer class="footer">
+  <p><a href="terms/">Terms of use</a> · <a href="privacy/">Privacy notice</a> · <a href="delete-account/">Delete your account</a> · <a href="mailto:support@heronapp.co.uk">support@heronapp.co.uk</a></p>
+</footer>
 </body>
 </html>
